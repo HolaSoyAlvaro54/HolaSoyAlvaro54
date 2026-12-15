@@ -5,7 +5,7 @@ Me interesa la administración de sistemas Linux, las redes, la seguridad
 perimetral y automatizar lo que se repite con Python y contenedores.
 
 - 🔭 Ahora mismo: desplegando servicios en **Kubernetes** con k3d y pipelines de CI.
-- 🌱 Aprendiendo: Helm, observabilidad con Prometheus y hardening de Linux.
+- 🦀  Aprendiendo actualmente:Rust (enfocado en programación de sistemas, herramientas CLI y rendimiento).
 - 📫 Cómo contactarme: [GitHub](https://github.com/HolaSoyAlvaro54)
 
 ---
