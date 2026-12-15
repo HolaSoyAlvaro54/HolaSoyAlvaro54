@@ -10,25 +10,6 @@ perimetral y automatizar lo que se repite con Python y contenedores.
 
 ---
 
-### Proyectos destacados
-
-#### [mini-nortelog-k8s](https://github.com/HolaSoyAlvaro54/mini-nortelog-k8s) 🚚
-
-NorteLog (empresa ficticia) desplegada en un clúster local de Kubernetes con
-**k3d**: 1 servidor y 2 agentes.
-
-- Web con nginx, seguimiento de envíos con `traefik/whoami`, PostgreSQL con PVC
-  de 1 GiB y Adminer, todo tras un Ingress de Traefik.
-- Clúster como código (`k3d/cluster.yaml`), Kustomize, Makefile de ciclo de vida
-  y secretos fuera de Git.
-- Pipeline en GitHub Actions que valida los manifiestos y **despliega en un k3d
-  limpio** en cada PR.
-- Siete pruebas documentadas con capturas reales: autorreparación, reparto de
-  carga, escalado, rollout y vuelta atrás, caída de un nodo, persistencia y
-  reconstrucción desde cero en 214 s.
-
-
-
 ### Herramientas con las que trabajo
 
 ![Linux](https://img.shields.io/badge/Linux-333?logo=linux&logoColor=white)
