@@ -27,14 +27,7 @@ NorteLog (empresa ficticia) desplegada en un clúster local de Kubernetes con
   carga, escalado, rollout y vuelta atrás, caída de un nodo, persistencia y
   reconstrucción desde cero en 214 s.
 
-[![CI](https://github.com/HolaSoyAlvaro54/mini-nortelog-k8s/actions/workflows/ci.yml/badge.svg)](https://github.com/HolaSoyAlvaro54/mini-nortelog-k8s/actions/workflows/ci.yml)
 
-#### [k8s-labs](https://github.com/HolaSoyAlvaro54/k8s-labs) 📚
-
-Laboratorio de Kubernetes con una biblioteca municipal: Kustomize, ConfigMaps,
-volúmenes y un Makefile para levantar y destruir el entorno.
-
----
 
 ### Herramientas con las que trabajo
 
