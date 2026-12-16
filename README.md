@@ -4,7 +4,10 @@
 
 ### About
 
-Second-year ASIR student (*Administración de Sistemas Informáticos en Red*)
+Computer science student with a completed Intermediate Degree in Computer
+Systems and Networking (*Sistemas Microinformáticos y Redes*, SMIR). I am
+currently in the second year of the Higher Degree in Networked Computer Systems
+Administration (*Administración de Sistemas Informáticos en Red*, ASIR),
 focused on Linux systems administration, networking, perimeter security, and
 automating repetitive tasks with Python and containers.
 
