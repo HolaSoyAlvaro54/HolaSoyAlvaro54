@@ -1,20 +1,20 @@
 <p align="center">
-  <img src="assets/header.svg?v=2" width="100%" alt="Álvaro González — ASIR, Linux, redes y seguridad" />
+  <img src="assets/header.svg?v=2" width="100%" alt="Álvaro González — ASIR, Linux, networking and security" />
 </p>
 
-### Hola, soy Álvaro 👋
+### About
 
-Estudiante de **2.º de ASIR** (Administración de Sistemas Informáticos en Red).
-Me interesa la administración de sistemas Linux, las redes, la seguridad
-perimetral y automatizar lo que se repite con Python y contenedores.
+Second-year ASIR student (*Administración de Sistemas Informáticos en Red*)
+focused on Linux systems administration, networking, perimeter security, and
+automating repetitive tasks with Python and containers.
 
-- 🔭 Ahora mismo: desplegando servicios en **Kubernetes** con k3d y pipelines de CI.
-- 🦀  Aprendiendo actualmente:Rust (enfocado en programación de sistemas, herramientas CLI y rendimiento).
-- 📫 Cómo contactarme: [GitHub](https://github.com/HolaSoyAlvaro54)
+- **Currently:** deploying services on **Kubernetes** with k3d and building CI pipelines.
+- **Learning:** Rust, with an emphasis on systems programming, CLI tooling, and performance.
+- **Contact:** [GitHub](https://github.com/HolaSoyAlvaro54)
 
 ---
 
-### Herramientas con las que trabajo
+### Tools and Technologies
 
 ![Linux](https://img.shields.io/badge/Linux-333?logo=linux&logoColor=white)
 ![Debian](https://img.shields.io/badge/Debian-A81D33?logo=debian&logoColor=white)
@@ -29,5 +29,5 @@ perimetral y automatizar lo que se repite con Python y contenedores.
 
 ---
 
-<sub>Los proyectos de este perfil son trabajos de clase y laboratorios
-personales; las empresas y los datos que aparecen en ellos son ficticios.</sub>
+<sub>Projects in this profile are coursework and personal labs; any companies
+and data depicted are fictional.</sub>
