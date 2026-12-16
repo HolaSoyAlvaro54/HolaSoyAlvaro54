@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Álvaro González — ASIR, Linux, redes y seguridad" />
+</p>
+
 ### Hola, soy Álvaro 👋
 
 Estudiante de **2.º de ASIR** (Administración de Sistemas Informáticos en Red).
