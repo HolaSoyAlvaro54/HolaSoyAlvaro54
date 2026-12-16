@@ -79,10 +79,30 @@
     .lbl.hi { fill: #f5f5f5; }
     .lbl.bad { fill: #ffffff; }
 
+    /* terminal window */
+    .term-slot { opacity: 0; animation: termSlot 20s steps(1) infinite; }
+    .ts1 { animation-delay: 0s; } .ts2 { animation-delay: -15s; } .ts3 { animation-delay: -10s; } .ts4 { animation-delay: -5s; }
+    @keyframes termSlot { 0% { opacity: 1; } 25% { opacity: 0; } 100% { opacity: 0; } }
+    .tcover { animation: typeIn 20s linear infinite; }
+    @keyframes typeIn { 0% { transform: translateX(0); animation-timing-function: steps(22); } 8%, 100% { transform: translateX(100%); } }
+    .ts1 .tcover, .ts1 .tout { animation-delay: 0s; }
+    .ts2 .tcover, .ts2 .tout { animation-delay: -15s; }
+    .ts3 .tcover, .ts3 .tout { animation-delay: -10s; }
+    .ts4 .tcover, .ts4 .tout { animation-delay: -5s; }
+    .tout { opacity: 0; animation-duration: 20s; animation-iteration-count: infinite; }
+    .to1 { animation-name: to1; } .to2 { animation-name: to2; } .to3 { animation-name: to3; } .to4 { animation-name: to4; }
+    @keyframes to1 { 0%, 8% { opacity: 0; } 8.1%, 25% { opacity: 1; } 25.1%, 100% { opacity: 0; } }
+    @keyframes to2 { 0%, 11% { opacity: 0; } 11.1%, 25% { opacity: 1; } 25.1%, 100% { opacity: 0; } }
+    @keyframes to3 { 0%, 14% { opacity: 0; } 14.1%, 25% { opacity: 1; } 25.1%, 100% { opacity: 0; } }
+    @keyframes to4 { 0%, 17% { opacity: 0; } 17.1%, 25% { opacity: 1; } 25.1%, 100% { opacity: 0; } }
+
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; }
       .r1 { opacity: 1; }
       .r1 .cover { transform: translateX(330px); }
+      .ts1 { opacity: 1; }
+      .ts1 .tcover { transform: translateX(100%); }
+      .ts1 .tout { opacity: 1; }
       .scan, .ring, .flow { display: none; }
     }
   </style>
@@ -131,51 +151,47 @@
 
   <text x="62" y="266" class="mono dim rise d3" font-size="13">2º ASIR · Linux · redes · seguridad perimetral · Docker · Python</text>
 
-  <!-- right: network map -->
+  <!-- right: terminal window -->
   <g class="rise d2">
-    <g class="link">
-      <line x1="770" y1="95"  x2="885" y2="58"/>
-      <line x1="885" y1="58"  x2="1015" y2="88"/>
-      <line x1="1015" y1="88" x2="1120" y2="62"/>
-      <line x1="770" y1="95"  x2="830" y2="205"/>
-      <line x1="885" y1="58"  x2="960" y2="155"/>
-      <line x1="1015" y1="88" x2="960" y2="155"/>
-      <line x1="830" y1="205" x2="960" y2="155"/>
-      <line x1="960" y1="155" x2="1095" y2="195"/>
-      <line x1="1120" y1="62" x2="1095" y2="195"/>
-      <line x1="830" y1="205" x2="930" y2="252"/>
-      <line x1="960" y1="155" x2="930" y2="252"/>
+    <rect x="710" y="46" width="430" height="212" rx="10" fill="#000000" stroke="#2e2e2e"/>
+    <line x1="710" y1="73" x2="1140" y2="73" stroke="#2e2e2e"/>
+    <circle cx="726" cy="59.5" r="3.5" fill="#f5f5f5"/>
+    <circle cx="740" cy="59.5" r="3.5" fill="#555555"/>
+    <circle cx="754" cy="59.5" r="3.5" fill="#333333"/>
+    <text x="772" y="63.5" class="mono dim" font-size="11">alvaro@debian — zsh</text>
+    <g class="term-slot ts1">
+      <text x="724" y="100" class="cyan" font-size="13">❯</text>
+      <text x="746" y="100" class="txt" font-size="12" textLength="202" lengthAdjust="spacing">kubectl get pods -n nortelog</text>
+      <g class="tcover"><rect x="746" y="87" width="202" height="18" fill="#000000"/><rect class="cursor" x="746" y="89" width="7" height="14" fill="#ffffff"/></g>
+        <text x="746" y="124" class="tout to1 dim" font-size="11.5">NAME                   READY   STATUS</text>
+        <text x="746" y="143" class="tout to2 txt" font-size="11.5">nginx-7c9f8d-2xk4p     1/1     Running</text>
+        <text x="746" y="162" class="tout to3 txt" font-size="11.5">postgres-0             1/1     Running</text>
+        <text x="746" y="181" class="tout to4 txt" font-size="11.5">whoami-6b7d9c-9p2lm    1/1     Running</text>
     </g>
-    <g>
-      <line class="flow"             pathLength="100" x1="885" y1="58"  x2="960" y2="155"/>
-      <line class="flow rev f2"      pathLength="100" x1="830" y1="205" x2="960" y2="155"/>
-      <line class="flow f3 slow"     pathLength="100" x1="960" y1="155" x2="1095" y2="195"/>
-      <line class="flow f4"          pathLength="100" x1="770" y1="95"  x2="885" y2="58"/>
-      <line class="flow rev f5 slow" pathLength="100" x1="1015" y1="88" x2="1120" y2="62"/>
-      <line class="flow f2 slow"     pathLength="100" x1="960" y1="155" x2="930" y2="252"/>
-      <line class="flow rev f3"      pathLength="100" x1="1015" y1="88" x2="960" y2="155"/>
+    <g class="term-slot ts2">
+      <text x="724" y="100" class="cyan" font-size="13">❯</text>
+      <text x="746" y="100" class="txt" font-size="12" textLength="266" lengthAdjust="spacing">docker ps --format "table {{.Names}}"</text>
+      <g class="tcover"><rect x="746" y="87" width="266" height="18" fill="#000000"/><rect class="cursor" x="746" y="89" width="7" height="14" fill="#ffffff"/></g>
+        <text x="746" y="124" class="tout to1 dim" font-size="11.5">NAMES       STATUS</text>
+        <text x="746" y="143" class="tout to2 txt" font-size="11.5">nginx       Up 3 hours</text>
+        <text x="746" y="162" class="tout to3 txt" font-size="11.5">postgres    Up 3 hours</text>
+        <text x="746" y="181" class="tout to4 txt" font-size="11.5">adminer     Up 3 hours</text>
     </g>
-
-    <circle class="ring" cx="960" cy="155" r="9"/>
-    <circle class="ring late" cx="960" cy="155" r="9"/>
-    <circle class="hub" cx="960" cy="155" r="9"/>
-    <circle class="node" cx="770" cy="95" r="6"/>
-    <circle class="node" cx="885" cy="58" r="6"/>
-    <circle class="node" cx="1015" cy="88" r="6"/>
-    <circle class="node" cx="1120" cy="62" r="6"/>
-    <circle class="node" cx="830" cy="205" r="6"/>
-    <circle class="node" cx="930" cy="252" r="6"/>
-    <circle class="node alert" cx="1095" cy="195" r="6"/>
-
-    <g class="mono">
-      <text x="976" y="173" class="lbl hi">alvaro</text>
-      <text x="742" y="82"  class="lbl">fw</text>
-      <text x="870" y="42"  class="lbl">router</text>
-      <text x="1003" y="72" class="lbl">dns</text>
-      <text x="1110" y="46" class="lbl">cloud</text>
-      <text x="786" y="227" class="lbl">vpn</text>
-      <text x="946" y="272" class="lbl">docker</text>
-      <text x="1110" y="220" class="lbl bad">ids!</text>
+    <g class="term-slot ts3">
+      <text x="724" y="100" class="cyan" font-size="13">❯</text>
+      <text x="746" y="100" class="txt" font-size="12" textLength="194" lengthAdjust="spacing">python3 automate.py --check</text>
+      <g class="tcover"><rect x="746" y="87" width="194" height="18" fill="#000000"/><rect class="cursor" x="746" y="89" width="7" height="14" fill="#ffffff"/></g>
+        <text x="746" y="124" class="tout to1 dim" font-size="11.5">[ok] backups        synced</text>
+        <text x="746" y="143" class="tout to2 txt" font-size="11.5">[ok] containers     running</text>
+        <text x="746" y="162" class="tout to3 txt" font-size="11.5">[ok] 12 tareas programadas</text>
+    </g>
+    <g class="term-slot ts4">
+      <text x="724" y="100" class="cyan" font-size="13">❯</text>
+      <text x="746" y="100" class="txt" font-size="12" textLength="151" lengthAdjust="spacing">cargo build --release</text>
+      <g class="tcover"><rect x="746" y="87" width="151" height="18" fill="#000000"/><rect class="cursor" x="746" y="89" width="7" height="14" fill="#ffffff"/></g>
+        <text x="746" y="124" class="tout to1 dim" font-size="11.5">Compiling cli v0.1.0</text>
+        <text x="746" y="143" class="tout to2 txt" font-size="11.5">Finished `release` profile [optimized]</text>
+        <text x="746" y="162" class="tout to3 txt" font-size="11.5">target/release/cli</text>
     </g>
   </g>
 
